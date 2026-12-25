@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources><color name="leaf">#0F3D33</color><style name="App" parent="@android:style/Theme.Material.Light.NoActionBar"><item name="android:colorPrimaryDark">@color/leaf</item><item name="android:statusBarColor">@color/leaf</item><item name="android:windowBackground">@color/leaf</item></style></resources>
