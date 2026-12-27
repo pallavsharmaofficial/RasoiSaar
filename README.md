@@ -11,4 +11,4 @@ All names, prices, areas and pictures are samples. Data stays on the phone or br
 
 `site/` holds the website and the app (plain HTML, CSS and JavaScript). `android/` wraps the same files in an app; run `android/build.sh` on a Mac with Android Studio, then commit `site/RasoiSaar-demo.apk`. Pushing to `main` publishes `site/`.
 
-Fonts: Baloo 2 and Mukta, SIL Open Font License, licences in `site/fonts/`.
+Fonts: Baloo 2, Baloo Paaji 2, Mukta and Mukta Mahee, SIL Open Font License, licences in `site/fonts/`.
