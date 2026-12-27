@@ -5,6 +5,7 @@ A working demo of an ordering, tiffin and accounts app for a small restaurant, i
 - Website: https://pallavsharmaofficial.github.io/RasoiSaar/
 - Demo app in the browser: https://pallavsharmaofficial.github.io/RasoiSaar/app.html
 - Android test app: https://pallavsharmaofficial.github.io/RasoiSaar/RasoiSaar-demo.apk
+- Plan page for Apni Rasoi: https://pallavsharmaofficial.github.io/RasoiSaar/plan.html
 
 All names, prices, areas and pictures are samples. Data stays on the phone or browser that opened it, so orders do not travel between phones in this demo.
 
